@@ -44,6 +44,7 @@ Ranking de Vendedores (% de meta atingida)
 <img width="1870" height="852" alt="Margem_bruta" src="https://github.com/user-attachments/assets/d2ee79c3-148e-4c7a-968d-c1b98bd9d0d8" />
 <img width="1484" height="803" alt="Notas_emitidas" src="https://github.com/user-attachments/assets/c686cd84-fd1d-4ac9-b7bd-be00fd858c3d" />
 <img width="1540" height="965" alt="Tab_relacionamento" src="https://github.com/user-attachments/assets/b0516009-1337-4707-8422-3ba4e8e4316e" />
+<img width="182" height="480" alt="image" src="https://github.com/user-attachments/assets/3ad6201a-5a2d-4276-a9e3-7b1f57c3f9aa" />
 
 
 🚀 Resultado
